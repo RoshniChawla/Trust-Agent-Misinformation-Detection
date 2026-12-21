@@ -1,0 +1,15 @@
+torch>=2.0.0
+transformers>=4.35.0
+sentence-transformers
+faiss-cpu
+opencv-python
+Pillow
+spacy
+serpapi
+numpy
+scikit-learn
+python-dotenv
+langgraph
+fastapi
+uvicorn[standard]
+python-multipart

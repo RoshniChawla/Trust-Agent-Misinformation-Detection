@@ -1,0 +1,11 @@
+.env
+backend/.env
+artifacts/
+dataset/newsclippings_sample/
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+agents/*_old.py
+.newsclippings_cache/
+image-text-verification/VERITE/figments.png
